@@ -5,7 +5,6 @@ const LIMIT = 10;
 const MAX_TERMS = 5;
 const FALLBACK_IMAGE = 'https://placehold.co';
 
-// Estado de la aplicación
 let terms = [];
 const cache = {};
 
